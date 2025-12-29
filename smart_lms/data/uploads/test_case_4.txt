@@ -1,0 +1,18 @@
+Lecture Notes - Data Structures
+
+Today we covered:
+- Arrays and their properties
+- Time complexity O(n) for search
+- Space complexity O(1) for access
+
+Important formulas:
+Binary search: O(log n)
+Quick sort: O(n log n) average case
+
+Assignment: Implement binary tree
+Due date: Next Friday
+
+Questions to review:
+1. What is the difference between stack and queue?
+2. How does hash table collision resolution work?
+3. Explain recursive vs iterative approaches

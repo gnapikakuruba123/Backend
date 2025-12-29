@@ -1,0 +1,27 @@
+Chapter 3: Neural Networks
+
+Neural networks are computing systems inspired by biological neural networks. They consist of interconnected nodes that process information.
+
+Basic Architecture:
+- Input Layer: Receives data
+- Hidden Layers: Process information
+- Output Layer: Produces results
+
+Mathematical Foundation:
+The activation function σ(x) = 1 / (1 + e^(-x)) is commonly used.
+
+Code Example:
+import numpy as np
+
+class NeuralNetwork:
+    def __init__(self, layers):
+        self.layers = layers
+        self.weights = []
+    
+    def forward(self, x):
+        return self.sigmoid(x)
+    
+    def sigmoid(self, x):
+        return 1 / (1 + np.exp(-x))
+
+Training involves adjusting weights through backpropagation to minimize error.

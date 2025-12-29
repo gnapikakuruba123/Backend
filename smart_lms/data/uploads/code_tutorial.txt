@@ -1,0 +1,28 @@
+CamScanner
+Python Programming Tutorial
+CamScanner
+
+def fibonacci(n):
+    if n <= 1:
+        return n
+    return fibonacci(n-1) + fibonacci(n-2)
+
+Created with CamScanner
+
+The Fibonacci sequence is a series where each number is the sum of the two preceding ones.
+
+Time Complexity: O(2^n) - exponential
+Space Complexity: O(n) - due to recursion stack
+
+CamScanner CamScanner
+
+Optimization using dynamic programming:
+
+def fibonacci_dp(n):
+    dp = [0, 1]
+    for i in range(2, n+1):
+        dp.append(dp[i-1] + dp[i-2])
+    return dp[n]
+
+This reduces time complexity to O(n) and space to O(n).
+Page 1 of 2

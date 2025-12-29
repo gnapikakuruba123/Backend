@@ -1,0 +1,12 @@
+CamScanner
+Introduction to Machine Learning
+CamScanner
+Machine learning is a subset of artificial intelligence that enables computers to learn and make decisions from data without being explicitly programmed.
+Created with CamScanner
+Key Concepts:
+1. Supervised Learning - Learning with labeled data
+2. Unsupervised Learning - Finding patterns in unlabeled data
+3. Reinforcement Learning - Learning through interaction
+CamScanner CamScanner
+Applications include image recognition, natural language processing, and recommendation systems.
+Page 1 of 5
